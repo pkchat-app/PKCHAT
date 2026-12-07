@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PK CHAT — Global Communication & Safety Platform</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif; }
+    body {
+      background: radial-gradient(circle at top left, #1565c0 0%, #0a2a5e 48%, #05132b 100%);
+      color: #f8fafc;
+      min-height: 100vh;
+      line-height: 1.65;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 24px 18px 56px; }
+    .glass {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 22px;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.3);
+    }
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 16px; padding: 16px 24px; margin-bottom: 28px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .dove-box {
+      width: 48px; height: 48px; border-radius: 14px;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      display: flex; align-items: center; justify-content: center; font-size: 1.5rem;
+    }
+    .brand-title { font-size: 1.35rem; font-weight: 700; letter-spacing: 0.3px; }
+    .brand-sub { font-size: 0.78rem; color: #bae6fd; }
+    nav { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; }
+    nav a { color: #e2e8f0; text-decoration: none; font-size: 0.94rem; font-weight: 500; }
+    nav a:hover { color: #7dd3fc; }
+    .hero { padding: 38px 32px; margin-bottom: 24px; }
+    .badge {
+      display: inline-block; padding: 6px 14px; border-radius: 999px;
+      background: rgba(56, 189, 248, 0.18); border: 1px solid rgba(125, 211, 252, 0.4);
+      color: #bae6fd; font-size: 0.85rem; font-weight: 600; margin-bottom: 16px;
+    }
+    .hero h1 { font-size: 2.25rem; line-height: 1.25; margin-bottom: 14px; }
+    .hero p { max-width: 740px; color: #dbeafe; font-size: 1.05rem; margin-bottom: 24px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 14px; }
+    .btn {
+      padding: 13px 24px; border-radius: 12px; text-decoration: none;
+      font-weight: 600; font-size: 0.96rem; display: inline-block;
+    }
+    .btn-main { background: #38bdf8; color: #051933; }
+    .btn-main:hover { background: #7dd3fc; }
+    .btn-sec { background: rgba(255, 255, 255, 0.12); color: #ffffff; border: 1px solid rgba(255, 255, 255, 0.3); }
+    .btn-sec:hover { background: rgba(255, 255, 255, 0.22); }
+    .stats {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px; margin-bottom: 24px;
+    }
+    .stat { padding: 20px; text-align: center; }
+    .stat strong { display: block; font-size: 1.6rem; color: #7dd3fc; margin-bottom: 4px; }
+    .stat span { font-size: 0.9rem; color: #cbd5e1; }
+    .section { padding: 28px; margin-bottom: 24px; }
+    .section h2 { font-size: 1.45rem; margin-bottom: 18px; color: #ffffff; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+    .card {
+      background: rgba(8, 25, 56, 0.45); border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 16px; padding: 20px;
+    }
+    .card h3 { color: #7dd3fc; font-size: 1.08rem; margin-bottom: 8px; }
+    .card p { color: #e2e8f0; font-size: 0.94rem; }
+    .info-list { list-style: none; display: grid; gap: 10px; color: #e2e8f0; }
+    footer {
+      text-align: center; padding: 24px; color: #cbd5e1; font-size: 0.9rem;
+    }
+    footer a { color: #7dd3fc; text-decoration: none; margin: 0 10px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="glass">
+      <div class="brand">
+        <div class="dove-box">🕊️🌿</div>
+        <div>
+          <div class="brand-title">PK CHAT</div>
+          <div class="brand-sub">Official Communication & Safety Platform</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#features">சிறப்பம்சங்கள்</a>
+        <a href="#safety">பாதுகாப்பு</a>
+        <a href="#enterprise">நிறுவன விவரம்</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="delete-account.html">Delete Account</a>
+      </nav>
+    </header>
+
+    <section class="glass hero">
+      <div class="badge">PK CHAT • Package: com.pkset.app</div>
+      <h1>நம்பிக்கையான தகவல் தொடர்பும் குடும்பப் பாதுகாப்பும் ஒரே தளத்தில்</h1>
+      <p>
+        130+ மொழிகளில் நேரலை மொழிபெயர்ப்பு, ECG வாய்ஸ் நோட், 4 மணிநேர நேரடி கேலரி வீடியோ,
+        மற்றும் 3 நம்பிக்கையான குடும்ப உறுப்பினர்களுக்கான அவசர SOS பாதுகாப்பு ஆகியவற்றுடன்
+        உருவாக்கப்பட்ட நவீனத் தொடர்புத் தளம்.
+      </p>
+      <div class="actions">
+        <a class="btn btn-main" href="https://jeradkaran2022-tech.github.io/PK-chat/" target="_blank">PK CHAT Web App திறக்க</a>
+        <a class="btn btn-sec" href="#enterprise">Google Play வெளியீடு (விரைவில்)</a>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="glass stat">
+        <strong>130+</strong>
+        <span>நேரலை மொழிபெயர்ப்பு மொழிகள்</span>
+      </div>
+      <div class="glass stat">
+        <strong>4 Hours</strong>
+        <span>நேரடி கேலரி வீடியோ பகிர்வு</span>
+      </div>
+      <div class="glass stat">
+        <strong>3 Contacts</strong>
+        <span>தனிப்பட்ட குடும்ப SOS பாதுகாப்பு</span>
+      </div>
+      <div class="glass stat">
+        <strong>Free Chat</strong>
+        <span>அடிப்படை சாட் பயனர்களுக்கு இலவசம்</span>
+      </div>
+    </section>
+
+    <section id="features" class="glass section">
+      <h2>முக்கியத் தொழில்நுட்பச் சிறப்பம்சங்கள்</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>🌐 130+ மொழி நேரலை மொழிபெயர்ப்பு</h3>
+          <p>தமிழ், ஆங்கிலம், தங்கிலீஷ் உள்ளிட்ட பல மொழிகளிலும் தடையின்றி உரையாடவும் மொழிபெயர்க்கவும் உதவும் வசதி.</p>
+        </div>
+        <div class="card">
+          <h3>💓 ECG அனிமேஷன் வாய்ஸ் நோட்</h3>
+          <p>அனுப்புவதற்கு முன்பே கேட்டுச் சரிபார்க்கும் வசதி மற்றும் அழிக்கும் கட்டுப்பாடுகளுடன் கூடிய துல்லியமான குரல் பதிவு.</p>
+        </div>
+        <div class="card">
+          <h3>🎬 கலங்கல் இல்லாத மீடியா & வீடியோ</h3>
+          <p>தெளிவான புகைப்படங்கள், 4 மணிநேரம் வரையிலான வீடியோக்கள், மற்றும் நீல இதய லைக்குடன் கூடிய ஸ்டேட்டஸ் அனுபவம்.</p>
+        </div>
+        <div class="card">
+          <h3>🛡️ அவசர SOS & பயனர் பாதுகாப்பு</h3>
+          <p>ஆபாச உள்ளடக்கத் தடை, தெளிவான தனியுரிமைக் கட்டுப்பாடு, மற்றும் 3 குடும்ப உறுப்பினர்களுக்கான அவசர தொடர்பு வசதி.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="safety" class="glass section">
+      <h2>பயனுள்ள பொதுப் பாதுகாப்பு & முன்னெச்சரிக்கை வழிகாட்டி</h2>
+      <ul class="info-list">
+        <li>• <strong>டிஜிட்டல் பாதுகாப்பு:</strong> உங்கள் OTP, கணக்கு விவரங்கள் மற்றும் தனிப்பட்ட தகவல்களை எவரிடமும் பகிர வேண்டாம்.</li>
+        <li>• <strong>வானிலை & பேரிடர் பாதுகாப்பு:</strong> மழை, புயல் அல்லது அவசரச் சூழ்நிலைகளில் சாதனத்தை சார்ஜ் செய்து வைத்து, முக்கியத் தொடர்புகளை உடனுக்குடன் புதுப்பிக்கவும்.</li>
+        <li>• <strong>சுய-சோதனை உதவி:</strong> செயலியில் இணைப்பு நிலையைப் பார்க்க <em>Settings → Help → Run A-to-Z Self-Test</em> வசதியைப் பயன்படுத்தலாம்.</li>
+      </ul>
+    </section>
+
+    <section id="enterprise" class="glass section">
+      <h2>அதிகாரப்பூர்வ நிறுவன விவரங்கள்</h2>
+      <ul class="info-list">
+        <li>• <strong>தளம் / செயலி:</strong> PK CHAT (<code>com.pkset.app</code>)</li>
+        <li>• <strong>நிறுவனர் & உரிமையாளர்:</strong> Prashanth keransiya</li>
+        <li>• <strong>பயனர் உதவி:</strong> PK CHAT செயலியின் <em>Settings → Help</em> பகுதி வழியாக நேரடி வழிகாட்டலைப் பெறலாம்.</li>
+      </ul>
+    </section>
+
+    <footer class="glass">
+      <p>© 2026 PK CHAT. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.</p>
+      <div style="margin-top:10px;">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="delete-account.html">Delete Account</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
