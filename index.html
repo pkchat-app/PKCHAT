@@ -249,5 +249,37 @@
       <span><a href="privacy.html">Privacy Policy</a> | <a href="story.html">Story</a> | <a href="story-en.html">EN</a></span>
     </footer>
   </main>
+
+  <script>
+    window.PkBridge = window.PkBridge || {
+      hasNativeSpeech: function () {
+        return Boolean(
+          window.PkAndroidSpeechRecognizer &&
+          typeof window.PkAndroidSpeechRecognizer.startListening === "function"
+        );
+      },
+      startSpeech: function (langTag, onPartial, onFinal, onError) {
+        if (!this.hasNativeSpeech()) return false;
+        window.onPkSpeechPartial = onPartial || null;
+        window.onPkSpeechResult = onFinal || null;
+        window.onPkSpeechError = onError || null;
+        window.PkAndroidSpeechRecognizer.startListening(langTag || "ta-LK");
+        return true;
+      },
+      stopSpeech: function () {
+        try {
+          if (
+            window.PkAndroidSpeechRecognizer &&
+            typeof window.PkAndroidSpeechRecognizer.stopListening === "function"
+          ) {
+            window.PkAndroidSpeechRecognizer.stopListening();
+          }
+        } catch (_) {}
+        window.onPkSpeechPartial = null;
+        window.onPkSpeechResult = null;
+        window.onPkSpeechError = null;
+      }
+    };
+  </script>
 </body>
 </html>
